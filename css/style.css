@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  position: absolute;
+  width: 100%;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  color: rgb(245, 241, 241);
+}
+
+.logo img {
+  width: 35px;
+  height: 35px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffcc00;
+}
+
+.signup-btn {
+  background: rgb(238, 232, 232);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.hero {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+.hero-left {
+  background: #e9203d;
+  color: #111;
+  flex: 1;
+  padding: 160px 80px;
+  position: relative;
+}
+
+.hero-left h1 {
+  font-size: 70px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.highlight {
+  background: #ffdd00;
+  padding: 0 5px;
+}
+
+.dot {
+  color: black;
+  font-size: 80px;
+}
+
+.School {
+  margin-top: 30px;
+  font-size: 16px;
+  color: white;
+  width: 80%;
+}
+
+.cta-btn {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: #ffdd00;
+  color: #111;
+}
+
+.side-text {
+  position: absolute;
+  right: -40px;
+  bottom: 120px;
+  transform: rotate(-90deg);
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: white;
+}
+.hero-right {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+.slideshow {
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  animation: slideShow 18s infinite;
+}
+@keyframes slideShow {
+  0%   { background-image: url('/images/main8.jpg'); }
+  33%  { background-image: url('/images/nyumbani1.JPG'); }
+  66%  { background-image: url('/images/nyumbani3.JPG'); }
+  100% { background-image: url('/images/three.jpg'); }
+}
+
+.overlay-card {
+  position: absolute;
+  bottom: 0%;
+  left: 0%;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.overlay-card h2 {
+  font-size: 30px;
+  line-height: 1.3;
+}
+
+.yellow {
+  color: #14130c;
+  font-family: 'Brush Script MT', cursive;
+  font-size: 40px;
+}
+
+.innovation {
+  color: #000;
+  font-weight: 600;
+}
+
+.begin {
+  color: #444;
+}
+@media(max-width: 992px) {
+  .hero {
+    flex-direction: column;
+  }
+  .hero-left, .hero-right {
+    width: 100%;
+    height: auto;
+  }
+  .hero-left {
+    padding: 100px 40px;
+    text-align: center;
+  }
+  .side-text {
+    display: none;
+  }
+}
